@@ -5,7 +5,6 @@
 #include <cmath>
 
 using namespace std;
-using namespace chrono;
 
 class KQueensSolver {
 private:
@@ -110,7 +109,7 @@ int main() {
         return 1;
     }
 
-    if (K > 15) {
+    if (K >= 15) {
         cout << "Предупреждение: для K > 15 время выполнения может быть значительным" << endl;
     }
 
